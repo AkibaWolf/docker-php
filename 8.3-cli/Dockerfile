@@ -1,4 +1,4 @@
-FROM php:8.3.24-cli-trixie AS os-base
+FROM php:8.3.36-cli-trixie AS os-base
 
 # Set environment variables
 ENV USER_LOGIN=user
