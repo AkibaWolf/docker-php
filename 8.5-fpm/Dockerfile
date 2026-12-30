@@ -1,4 +1,4 @@
-FROM php:8.5.12-fpm-trixie AS os-base
+FROM php:8.5.14-fpm-trixie AS os-base
 
 # Set environment variables
 ENV USER_LOGIN=user

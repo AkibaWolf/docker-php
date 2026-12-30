@@ -1,4 +1,4 @@
-FROM php:8.2.24-cli-bookworm AS os-base
+FROM php:8.2.37-cli-bookworm AS os-base
 
 # Set environment variables
 ENV USER_LOGIN=user
